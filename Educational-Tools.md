@@ -84,8 +84,8 @@
 <br>
 
 #### Differential Privacy
-- [Free Textbook: The algorithmic foundations of DP, Dwork 2014](cis.upenn.edu/~aaroth/Papers/privacybook.pdf)
-- [Advanced Article: Deep Learning with Differential Privacy, Abadi 2016](arxiv.org/abs/1607.00133)
+- [Free Textbook: The algorithmic foundations of DP, Dwork 2014](https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf)
+- [Advanced Article: Deep Learning with Differential Privacy, Abadi 2016](https://arxiv.org/abs/1607.00133)
 - [Differential Privacy + Federated Learning Explained (+ Tutorial) | #AI101](https://youtu.be/MOcTGM_UteM)
 
 <br>
@@ -96,9 +96,9 @@
 <br>
 
 #### Federated Learning (FL)
-- [Article: Towards Federated Learning at Scale: System Design, Bonawitz 2019](arxiv.org/abs/1902.01046)
-- [More advanced: Distributed learning of deep neural network over multiple agents, 2018](arxiv.org/pdf/1810.06060.pdf)
-- [FL: Strategies for Improving Communication Efficiency, Konecny 2016](arxiv.org/abs/1610.05492)
+- [Article: Towards Federated Learning at Scale: System Design, Bonawitz 2019](https://arxiv.org/abs/1902.01046)
+- [More advanced: Distributed learning of deep neural network over multiple agents, 2018](https://arxiv.org/pdf/1810.06060.pdf)
+- [FL: Strategies for Improving Communication Efficiency, Konecny 2016](https://arxiv.org/abs/1610.05492)
 
 <br>
 
@@ -120,14 +120,14 @@
 <br>
 
 #### Git & Github
-- [A collection of learning resources for Git & GitHub](github.com/adventuroussrv/git-github)
+- [A collection of learning resources for Git & GitHub](https://github.com/adventuroussrv/git-github)
 - [Git Command Explorer](https://gitexplorer.com/)
 
 <br>
 
 #### Homomorphic Encryption (HE)
 - [Blog Post: Building Safe AI](https://iamtrask.github.io/2017/03/17/safe-ai/)
-- [Beginners Practical Guide](medium.com/privacy-preserving-natural-language-processing/homomorphic-encryption-for-beginners-a-practical-guide-part-1-b8f26d03a98a)
+- [Beginners Practical Guide](https://medium.com/privacy-preserving-natural-language-processing/homomorphic-encryption-for-beginners-a-practical-guide-part-1-b8f26d03a98a)
 - [OpenMined blogpost](https://blog.openmined.org/tag/homomorphic-encryption/)
 
 <br>
@@ -152,7 +152,7 @@
 #### Kotlin
 - [Kotlin Tutorials](https://kotlinlang.org/docs/tutorials/)
 - [Free YouTube Course](https://www.youtube.com/watch?v=OMxeOiPwAcQ&app=desktop)
-- [Free Udacity Course](www.udacity.com/course/developing-android-apps-with-kotlin--ud9012)
+- [Free Udacity Course](https://www.udacity.com/course/developing-android-apps-with-kotlin--ud9012)
 
 <br>
 
@@ -163,7 +163,7 @@
 - [Self-Created AI Masters Degree](https://hackernoon.com/my-self-created-ai-masters-degree-ddc7aae92d0e)
 - [Hands on ML book (General ML + Deep Learning + Reinforcement Learning)](https://www.amazon.co.uk/Hands-Machine-Learning-Scikit-Learn-TensorFlow/dp/1492032646)
 - [The Best Resources I Used to Teach Myself ML](https://www.freecodecamp.org/news/the-best-resources-i-used-to-teach-myself-machine-learning-part-1-292232d167/)
-- [My Curated List of AI and ML Resources from Around the Web](medium.com/machine-learning-in-practice/my-curated-list-of-ai-and-machine-learning-resources-from-around-the-web-9a97823b8524)
+- [My Curated List of AI and ML Resources from Around the Web](https://medium.com/machine-learning-in-practice/my-curated-list-of-ai-and-machine-learning-resources-from-around-the-web-9a97823b8524)
 
 <br>
 
@@ -175,11 +175,11 @@
 
 #### Natural Language Processing (NLP)
 - [Intro blog post](http://becominghuman.ai/a-simple-introduction-to-natural-language-processing-ea66a1747b32)
-- [Paper: NLP (Almost) From Scratch](www.jmlr.org/papers/volume12/collobert11a/collobert11a.pdf)
-- [Stanford Course (moderate)](web.stanford.edu/class/cs224n/)
+- [Paper: NLP (Almost) From Scratch](https://www.jmlr.org/papers/volume12/collobert11a/collobert11a.pdf)
+- [Stanford Course (moderate)](https://web.stanford.edu/class/cs224n/)
 - [NLP Datasets](https://quantumstat.com/dataset/dataset.html)
 - [SyferText tutorials](https://github.com/OpenMined/SyferText/tree/master/tutorials)
-- [New NLP Resources](newsletter.ruder.io/issues/nlp-progress-restrospectives-and-look-ahead-new-nlp-courses-independent-research-initiatives-interviews-lots-of-resources-217744)
+- [New NLP Resources](https://newsletter.ruder.io/issues/nlp-progress-restrospectives-and-look-ahead-new-nlp-courses-independent-research-initiatives-interviews-lots-of-resources-217744)
 
 <br>
 
@@ -225,7 +225,7 @@
 <br>
 
 #### Recurrent Neural Networks (RNNs)
-- [An Introduction to RNNs](medium.com/explore-artificial-intelligence/an-introduction-to-recurrent-neural-networks-72c97bf0912)
+- [An Introduction to RNNs](https://medium.com/explore-artificial-intelligence/an-introduction-to-recurrent-neural-networks-72c97bf0912)
 - [RNN Tutorial](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
 
 <br>
@@ -256,7 +256,7 @@
 
 #### TensorFlow
 - [TensorFlow guide](https://www.tensorflow.org/guide)
-- [Intro to TF for Deep Learning by TF](udacity.com/course/intro-to-tensorflow-for-deep-learning--ud187)
+- [Intro to TF for Deep Learning by TF](https://www.udacity.com/course/intro-to-tensorflow-for-deep-learning--ud187)
 - [Introduction to TF Lite by TF Lite](https://www.udacity.com/course/intro-to-tensorflow-lite--ud190)
 - [Coursera Course](https://www.coursera.org/specializations/tensorflow-in-practice)
 - [TF 2.0 Complete Course - Python Neural Networks for Beginners (freeCodeCamp)](https://youtu.be/tPYj3fFJGjk)
